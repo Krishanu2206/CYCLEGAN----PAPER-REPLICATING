@@ -1,0 +1,13 @@
+.venv
+data/
+dog.png
+pretrained.ipynb
+test/
+checkpoints/
+saved_trained_imgs/
+saved_test-imgs/
+saved_pred_imgs/
+models/20260608-141159--DISCRIMINATOR_X.pth
+models/20260608-141159--DISCRIMINATOR_Y.pth
+models/20260608-141159--GENERATOR_F_MAPPING_Y_TO_X.pth
+models/20260608-141159--GENERATOR_G_MAPPING_X_TO_Y.pth
